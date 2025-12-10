@@ -1,0 +1,389 @@
+header {
+    background-color: #234E8C;
+    color: white;
+    padding: 28px 0px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.3em;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+footer {
+    background:  linear-gradient(90deg, #234E8C, #1D3B70);
+    color: white;
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 60px;
+    font-size: 0.95em;
+}
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F6F9;
+    color: #2B2B2B;
+    line-height: 1.6;
+}
+nav {
+    background-color: #1D1F24;
+    padding: 12px 0;
+    text-align: center;
+}
+nav a {
+    color: #F1F1F1;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1em;
+    padding: 6px 4px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+nav a:hover {
+    background-color: #525154;;
+    color: white;
+    border-radius: 5px;
+
+}
+.section {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 50px
+}
+.section img {
+    width: 300px;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+}
+.section-text{
+    flex:1;
+}
+main {
+    max-width: 1000px;
+}
+
+.hero {
+    text-align: center;
+    background-image: url(Seoul.jpg);
+    background-size: cover;
+    background-position: 10% 33%;
+    padding: 60px;
+    color: white;
+}
+.content {
+    padding: 20px;
+}
+header h1, header h3 {
+    font-family: Georgia, serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+.event {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 0;
+    padding: 22px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.event img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.event-text {
+    max-width: 620px;
+}
+
+.event-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.5em;
+    color: #234E8C;
+    font-weight: 600;
+}
+
+.center {
+    text-align: center;
+}
+#seollal {
+    background-color:#FFFFFF;
+}
+
+#lotus {
+    background-color:#FFFFFF;
+}
+
+#bell {
+    background-color:#FFFFFF;
+}
+.food {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 0;
+    padding: 22px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.food img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-text {
+    max-width: 620px;
+}
+
+.food-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.5em;
+    color: #234E8C;
+    font-weight: 600;
+}
+
+#food {
+    background-color:#FFFFFF;
+}
+#myeong {
+    background-color:#FFFFFF;
+}
+#toso {
+    background-color:#FFFFFF;
+}
+.attraction {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 0;
+    padding: 22px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.attraction img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.attraction-text {
+    max-width: 620px;
+}
+.attraction-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.5em;
+    color: #234E8C;
+    font-weight: 600;
+}
+
+#att1 {
+    background-color:#FFFFFF;
+}
+
+#att2 {
+    background-color:#FFFFFF;
+}
+
+#att3 {
+    background-color:#FFFFFF;
+}
+.outdoor {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 0;
+    padding: 22px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.outdoor img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.outdoor-text {
+    max-width: 620px;
+}
+.outdoor-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.5em;
+    color: #234E8C;
+    font-weight: 600;
+}
+#out1 {
+    background-color:#FFFFFF;
+}
+
+#out2 {
+    background-color:#FFFFFF;
+}
+
+#out3 {
+    background-color:#FFFFFF;
+}
+.family {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 40px 0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.family img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.family-text {
+    max-width: 620px;
+}
+.family-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.5em;
+    color: #234E8C;
+    font-weight: 600;
+}
+
+#fam1 {
+    background-color:#FFFFFF;
+}
+
+#fam2 {
+    background-color:#FFFFFF;
+}
+
+#fam3 {
+    background-color:#FFFFFF;
+}
+.culture {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 0;
+    padding: 22px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.culture img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.culture-text {
+    max-width: 620px;
+}
+
+.culture-text h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 1.5em;
+    color: #234E8C;
+    font-weight: 600;
+}
+
+#culture1, #culture2, #culture3, #culture4 {
+    background-color: #ffffff;
+}
+
+.contact {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 35px 0;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.contact input[type="text"],
+.contact input[type="email"],
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.contact button {
+    background-color: #234E8C;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #1D3B70;
+}
+
+.faq {
+    margin: 40px 0;
+}
+
+.faq-item {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+}
+
+.faq-item h3 {
+    margin-top: 0;
+    color: #234E8C;
+    font-weight: 600;
+}
+body { font-family: 'Roboto', sans-serif; }
+header h1, header h3 { font-family: 'Playfair Display', serif; }
+button {
+  transition: transform 0.2s;
+}
+button:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.event:hover, .food:hover, .culture:hover, .family:hover, .outdoor:hover, .attraction:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s;
+}
+nav a:hover, .contact button:hover {
+    cursor: pointer;
+}
+
